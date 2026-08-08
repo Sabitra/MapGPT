@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_3456fb673ebeca04e542c4d0330084b3 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_3456fb673ebeca04e542c4d0330084b3" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_3456fb673ebeca04e542c4d0330084b3 = L.map(
+                "map_3456fb673ebeca04e542c4d0330084b3",
+                {
+                    center: [40.7127281, -74.0060152],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_339a675d703452a4cbe628655c0d3a77 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_339a675d703452a4cbe628655c0d3a77.addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var circle_88d7477f8f6cc5e867f30a45ba07acbb = L.circle(
+                [40.7127281, -74.0060152],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000.0, "stroke": true, "weight": 3}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+        var popup_7c7c2c5f6a406500d82222e83ccf3a70 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a9c978b4f2e249e3151d63ace3a45a8 = $(`<div id="html_3a9c978b4f2e249e3151d63ace3a45a8" style="width: 100.0%; height: 100.0%;">Search radius: 5.0km</div>`)[0];
+                popup_7c7c2c5f6a406500d82222e83ccf3a70.setContent(html_3a9c978b4f2e249e3151d63ace3a45a8);
+            
+        
+
+        circle_88d7477f8f6cc5e867f30a45ba07acbb.bindPopup(popup_7c7c2c5f6a406500d82222e83ccf3a70)
+        ;
+
+        
+    
+    
+            var marker_0e20f90f1aad5a51a8a373208eb158e9 = L.marker(
+                [40.7127281, -74.0060152],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_59651751479e268ebc6f4eb627d33d8f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0cf56e2f48208188948063c497ddc8a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ff1407e933e03ef61409a2bb52fc7d1 = $(`<div id="html_5ff1407e933e03ef61409a2bb52fc7d1" style="width: 100.0%; height: 100.0%;">Search Center: New York</div>`)[0];
+                popup_0cf56e2f48208188948063c497ddc8a1.setContent(html_5ff1407e933e03ef61409a2bb52fc7d1);
+            
+        
+
+        marker_0e20f90f1aad5a51a8a373208eb158e9.bindPopup(popup_0cf56e2f48208188948063c497ddc8a1)
+        ;
+
+        
+    
+    
+            marker_0e20f90f1aad5a51a8a373208eb158e9.bindTooltip(
+                `<div>
+                     Search Center
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0e20f90f1aad5a51a8a373208eb158e9.setIcon(icon_59651751479e268ebc6f4eb627d33d8f);
+            
+    
+            var marker_469f8e44cf8a016454ecc847fcd3b954 = L.marker(
+                [40.7103064, -74.0049658],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_662cbc15d28bbf78e378ce5d12b9352a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a939dec9ea9146dcc13ebf926740d391 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9bf060835cafb525eea4f7534adc6bc6 = $(`<div id="html_9bf060835cafb525eea4f7534adc6bc6" style="width: 100.0%; height: 100.0%;">             <b>NewYork-Presbyterian Lower Manhattan Hospital</b><br>             Type: hospital<br>             Distance: 0.28 km<br>             Coordinates: 40.7103, -74.0050             </div>`)[0];
+                popup_a939dec9ea9146dcc13ebf926740d391.setContent(html_9bf060835cafb525eea4f7534adc6bc6);
+            
+        
+
+        marker_469f8e44cf8a016454ecc847fcd3b954.bindPopup(popup_a939dec9ea9146dcc13ebf926740d391)
+        ;
+
+        
+    
+    
+            marker_469f8e44cf8a016454ecc847fcd3b954.bindTooltip(
+                `<div>
+                     NewYork-Presbyterian Lower Manhattan Hospital
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_469f8e44cf8a016454ecc847fcd3b954.setIcon(icon_662cbc15d28bbf78e378ce5d12b9352a);
+            
+    
+            var marker_4ab7b943c1b66ca96127c00b3a95ffc8 = L.marker(
+                [40.7100546, -74.0058746],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_cfb393173310c03b11cfb80f49fa1c80 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_07e1e30f4eff67eca40bb5ba4ee972ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a0e41cad115d4a7fd6394ee911c50984 = $(`<div id="html_a0e41cad115d4a7fd6394ee911c50984" style="width: 100.0%; height: 100.0%;">             <b>Liberty Endoscopy Center</b><br>             Type: hospital<br>             Distance: 0.30 km<br>             Coordinates: 40.7101, -74.0059             </div>`)[0];
+                popup_07e1e30f4eff67eca40bb5ba4ee972ed.setContent(html_a0e41cad115d4a7fd6394ee911c50984);
+            
+        
+
+        marker_4ab7b943c1b66ca96127c00b3a95ffc8.bindPopup(popup_07e1e30f4eff67eca40bb5ba4ee972ed)
+        ;
+
+        
+    
+    
+            marker_4ab7b943c1b66ca96127c00b3a95ffc8.bindTooltip(
+                `<div>
+                     Liberty Endoscopy Center
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4ab7b943c1b66ca96127c00b3a95ffc8.setIcon(icon_cfb393173310c03b11cfb80f49fa1c80);
+            
+    
+            var marker_37b21cd766b981a5da2ccae57008a6b4 = L.marker(
+                [40.7131856, -73.987839],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_dcbce86b04f1c56930fa459f64d4eac1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_32bbcdcc5569cd5293da947a59062499 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2a930e617c38d10676f412b8b4cbfe94 = $(`<div id="html_2a930e617c38d10676f412b8b4cbfe94" style="width: 100.0%; height: 100.0%;">             <b>Gouverneur Health Medical Center</b><br>             Type: hospital<br>             Distance: 1.54 km<br>             Coordinates: 40.7132, -73.9878             </div>`)[0];
+                popup_32bbcdcc5569cd5293da947a59062499.setContent(html_2a930e617c38d10676f412b8b4cbfe94);
+            
+        
+
+        marker_37b21cd766b981a5da2ccae57008a6b4.bindPopup(popup_32bbcdcc5569cd5293da947a59062499)
+        ;
+
+        
+    
+    
+            marker_37b21cd766b981a5da2ccae57008a6b4.bindTooltip(
+                `<div>
+                     Gouverneur Health Medical Center
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_37b21cd766b981a5da2ccae57008a6b4.setIcon(icon_dcbce86b04f1c56930fa459f64d4eac1);
+            
+    
+            var marker_80f61a6227c18801479de7f8807c1609 = L.marker(
+                [40.6978843, -73.9942217],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_34144d635866d96263e749d19883df2e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_11525a7473b8395a8edb7a8f75b0a4fd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a67bf57da418a2fe2ae0d78f3ff51865 = $(`<div id="html_a67bf57da418a2fe2ae0d78f3ff51865" style="width: 100.0%; height: 100.0%;">             <b>Downtown Pain Physicians Of Brooklyn</b><br>             Type: hospital<br>             Distance: 1.93 km<br>             Coordinates: 40.6979, -73.9942             </div>`)[0];
+                popup_11525a7473b8395a8edb7a8f75b0a4fd.setContent(html_a67bf57da418a2fe2ae0d78f3ff51865);
+            
+        
+
+        marker_80f61a6227c18801479de7f8807c1609.bindPopup(popup_11525a7473b8395a8edb7a8f75b0a4fd)
+        ;
+
+        
+    
+    
+            marker_80f61a6227c18801479de7f8807c1609.bindTooltip(
+                `<div>
+                     Downtown Pain Physicians Of Brooklyn
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_80f61a6227c18801479de7f8807c1609.setIcon(icon_34144d635866d96263e749d19883df2e);
+            
+    
+            var marker_644b0f68b7ecef74633f82822c1b9344 = L.marker(
+                [40.7318799, -73.9845807],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_f101e1d3d9431f6bd01d441d2606d228 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_76ff697c910373e687cfbe696ae29a9c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2539aa8c483938c2b3046ffba4499ae2 = $(`<div id="html_2539aa8c483938c2b3046ffba4499ae2" style="width: 100.0%; height: 100.0%;">             <b>New York Eye and Ear Infirmary of Mount Sinai</b><br>             Type: hospital<br>             Distance: 2.79 km<br>             Coordinates: 40.7319, -73.9846             </div>`)[0];
+                popup_76ff697c910373e687cfbe696ae29a9c.setContent(html_2539aa8c483938c2b3046ffba4499ae2);
+            
+        
+
+        marker_644b0f68b7ecef74633f82822c1b9344.bindPopup(popup_76ff697c910373e687cfbe696ae29a9c)
+        ;
+
+        
+    
+    
+            marker_644b0f68b7ecef74633f82822c1b9344.bindTooltip(
+                `<div>
+                     New York Eye and Ear Infirmary of Mount Sinai
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_644b0f68b7ecef74633f82822c1b9344.setIcon(icon_f101e1d3d9431f6bd01d441d2606d228);
+            
+    
+            var marker_64313ea74c5da048745827e999b2cb5e = L.marker(
+                [40.7377778, -74.0008333],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_2760ff6e1762ad07fc98c1618481fd75 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2f21a96eb2ae4e0fae79b9b8f06cb644 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1706408f1576d8758afd52600f85d7ba = $(`<div id="html_1706408f1576d8758afd52600f85d7ba" style="width: 100.0%; height: 100.0%;">             <b>Lenox Health Greenwich Village</b><br>             Type: hospital<br>             Distance: 2.82 km<br>             Coordinates: 40.7378, -74.0008             </div>`)[0];
+                popup_2f21a96eb2ae4e0fae79b9b8f06cb644.setContent(html_1706408f1576d8758afd52600f85d7ba);
+            
+        
+
+        marker_64313ea74c5da048745827e999b2cb5e.bindPopup(popup_2f21a96eb2ae4e0fae79b9b8f06cb644)
+        ;
+
+        
+    
+    
+            marker_64313ea74c5da048745827e999b2cb5e.bindTooltip(
+                `<div>
+                     Lenox Health Greenwich Village
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_64313ea74c5da048745827e999b2cb5e.setIcon(icon_2760ff6e1762ad07fc98c1618481fd75);
+            
+    
+            var marker_00083e428b1ac65c6851b2bedeba7089 = L.marker(
+                [40.7332252, -73.9824426],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_807be894013cde6f820cb33d854fe011 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3e1214c83f3ce5141689413d0838e0a0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1cc8498286e404d5e46e0fe7c5688bab = $(`<div id="html_1cc8498286e404d5e46e0fe7c5688bab" style="width: 100.0%; height: 100.0%;">             <b>Mount Sinai Beth Israel</b><br>             Type: hospital<br>             Distance: 3.02 km<br>             Coordinates: 40.7332, -73.9824             </div>`)[0];
+                popup_3e1214c83f3ce5141689413d0838e0a0.setContent(html_1cc8498286e404d5e46e0fe7c5688bab);
+            
+        
+
+        marker_00083e428b1ac65c6851b2bedeba7089.bindPopup(popup_3e1214c83f3ce5141689413d0838e0a0)
+        ;
+
+        
+    
+    
+            marker_00083e428b1ac65c6851b2bedeba7089.bindTooltip(
+                `<div>
+                     Mount Sinai Beth Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_00083e428b1ac65c6851b2bedeba7089.setIcon(icon_807be894013cde6f820cb33d854fe011);
+            
+    
+            var marker_f2f5324e9b4f8e633ab89caf4a4e54b6 = L.marker(
+                [40.7344007, -73.9829907],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_08eb36dc1ad3ee301f4bfdf22a87fbd3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_77e17a9fded100c3a063ba023e9c3d44 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cdc6ab871413e826090d1ec060872a48 = $(`<div id="html_cdc6ab871413e826090d1ec060872a48" style="width: 100.0%; height: 100.0%;">             <b>NYU Langone Orthopedic Hospital</b><br>             Type: hospital<br>             Distance: 3.09 km<br>             Coordinates: 40.7344, -73.9830             </div>`)[0];
+                popup_77e17a9fded100c3a063ba023e9c3d44.setContent(html_cdc6ab871413e826090d1ec060872a48);
+            
+        
+
+        marker_f2f5324e9b4f8e633ab89caf4a4e54b6.bindPopup(popup_77e17a9fded100c3a063ba023e9c3d44)
+        ;
+
+        
+    
+    
+            marker_f2f5324e9b4f8e633ab89caf4a4e54b6.bindTooltip(
+                `<div>
+                     NYU Langone Orthopedic Hospital
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f2f5324e9b4f8e633ab89caf4a4e54b6.setIcon(icon_08eb36dc1ad3ee301f4bfdf22a87fbd3);
+            
+    
+            var marker_03e285fd008137c4254889579e0ab51b = L.marker(
+                [40.7401034, -73.9893444],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_efff8fae5c5322cc7537a1bd8bcddbec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_756cc9fb836ebfa0fb4815cb0a0c9aad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23a6f4b049c3bf492f9898d0f51fc6f8 = $(`<div id="html_23a6f4b049c3bf492f9898d0f51fc6f8" style="width: 100.0%; height: 100.0%;">             <b>Aimee Raupp Wellness & Fertility Center</b><br>             Type: hospital<br>             Distance: 3.35 km<br>             Coordinates: 40.7401, -73.9893             </div>`)[0];
+                popup_756cc9fb836ebfa0fb4815cb0a0c9aad.setContent(html_23a6f4b049c3bf492f9898d0f51fc6f8);
+            
+        
+
+        marker_03e285fd008137c4254889579e0ab51b.bindPopup(popup_756cc9fb836ebfa0fb4815cb0a0c9aad)
+        ;
+
+        
+    
+    
+            marker_03e285fd008137c4254889579e0ab51b.bindTooltip(
+                `<div>
+                     Aimee Raupp Wellness & Fertility Center
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_03e285fd008137c4254889579e0ab51b.setIcon(icon_efff8fae5c5322cc7537a1bd8bcddbec);
+            
+    
+            var marker_d9728fff5b9b0f050ee4a3f50b378e16 = L.marker(
+                [40.6905839, -73.9779176],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_c523e8ee5e60314cf839416c13f8e0bc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ac134bb20a459bb67f2cbd3f3064d89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94aa79068da7a49bb714452bd6f80600 = $(`<div id="html_94aa79068da7a49bb714452bd6f80600" style="width: 100.0%; height: 100.0%;">             <b>Brooklyn Hospital Center</b><br>             Type: hospital<br>             Distance: 3.42 km<br>             Coordinates: 40.6906, -73.9779             </div>`)[0];
+                popup_7ac134bb20a459bb67f2cbd3f3064d89.setContent(html_94aa79068da7a49bb714452bd6f80600);
+            
+        
+
+        marker_d9728fff5b9b0f050ee4a3f50b378e16.bindPopup(popup_7ac134bb20a459bb67f2cbd3f3064d89)
+        ;
+
+        
+    
+    
+            marker_d9728fff5b9b0f050ee4a3f50b378e16.bindTooltip(
+                `<div>
+                     Brooklyn Hospital Center
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d9728fff5b9b0f050ee4a3f50b378e16.setIcon(icon_c523e8ee5e60314cf839416c13f8e0bc);
+            
+    
+            var marker_0fe3fea9162f7abbba9071e892c7d126 = L.marker(
+                [40.7370721, -73.9768987],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_f7fe6a8c85ffa809ab303e0c4fbb60c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c5a9d3001c6c291b1f66343a1a28e579 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc29143c17575f850241fe69d8154163 = $(`<div id="html_fc29143c17575f850241fe69d8154163" style="width: 100.0%; height: 100.0%;">             <b>Veteran Affairs New York Harbor Healthcare System</b><br>             Type: hospital<br>             Distance: 3.66 km<br>             Coordinates: 40.7371, -73.9769             </div>`)[0];
+                popup_c5a9d3001c6c291b1f66343a1a28e579.setContent(html_fc29143c17575f850241fe69d8154163);
+            
+        
+
+        marker_0fe3fea9162f7abbba9071e892c7d126.bindPopup(popup_c5a9d3001c6c291b1f66343a1a28e579)
+        ;
+
+        
+    
+    
+            marker_0fe3fea9162f7abbba9071e892c7d126.bindTooltip(
+                `<div>
+                     Veteran Affairs New York Harbor Healthcare System
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0fe3fea9162f7abbba9071e892c7d126.setIcon(icon_f7fe6a8c85ffa809ab303e0c4fbb60c8);
+            
+    
+            var marker_749dc7ec05d9261ccdae6f64b846e935 = L.marker(
+                [40.7152504, -74.0508589],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_38490df6550456ade648577f5b63635c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_84bf439eee25cb361e8e3ccce85f4ba1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eef283bff43d7c5128b974e2ea262498 = $(`<div id="html_eef283bff43d7c5128b974e2ea262498" style="width: 100.0%; height: 100.0%;">             <b>Jersey City Medical Center</b><br>             Type: hospital<br>             Distance: 3.80 km<br>             Coordinates: 40.7153, -74.0509             </div>`)[0];
+                popup_84bf439eee25cb361e8e3ccce85f4ba1.setContent(html_eef283bff43d7c5128b974e2ea262498);
+            
+        
+
+        marker_749dc7ec05d9261ccdae6f64b846e935.bindPopup(popup_84bf439eee25cb361e8e3ccce85f4ba1)
+        ;
+
+        
+    
+    
+            marker_749dc7ec05d9261ccdae6f64b846e935.bindTooltip(
+                `<div>
+                     Jersey City Medical Center
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_749dc7ec05d9261ccdae6f64b846e935.setIcon(icon_38490df6550456ade648577f5b63635c);
+            
+    
+            var marker_c9e207c5b6a30265f6c8f2e47b8c6219 = L.marker(
+                [40.7389726, -73.9752246],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_9a23fa36e098d45fbd5075cbc8d90be5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_296313b9d4875c428887e113a6d0eb9a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_496d33f5ae2024ebc0a3aeceb74f4beb = $(`<div id="html_496d33f5ae2024ebc0a3aeceb74f4beb" style="width: 100.0%; height: 100.0%;">             <b>NYC Health + Hospitals/Bellevue</b><br>             Type: hospital<br>             Distance: 3.91 km<br>             Coordinates: 40.7390, -73.9752             </div>`)[0];
+                popup_296313b9d4875c428887e113a6d0eb9a.setContent(html_496d33f5ae2024ebc0a3aeceb74f4beb);
+            
+        
+
+        marker_c9e207c5b6a30265f6c8f2e47b8c6219.bindPopup(popup_296313b9d4875c428887e113a6d0eb9a)
+        ;
+
+        
+    
+    
+            marker_c9e207c5b6a30265f6c8f2e47b8c6219.bindTooltip(
+                `<div>
+                     NYC Health + Hospitals/Bellevue
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c9e207c5b6a30265f6c8f2e47b8c6219.setIcon(icon_9a23fa36e098d45fbd5075cbc8d90be5);
+            
+    
+            var marker_62b0562c2d155d721a07f005fe5c11d4 = L.marker(
+                [40.7413556, -74.0340099],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_45e7644762fd884c1897a5d64e44c8b2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_911396199f8a803e7de4af401d57da0a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f155588180a0591c2cec1b88248bf133 = $(`<div id="html_f155588180a0591c2cec1b88248bf133" style="width: 100.0%; height: 100.0%;">             <b>Hoboken University Medical Center</b><br>             Type: hospital<br>             Distance: 3.96 km<br>             Coordinates: 40.7414, -74.0340             </div>`)[0];
+                popup_911396199f8a803e7de4af401d57da0a.setContent(html_f155588180a0591c2cec1b88248bf133);
+            
+        
+
+        marker_62b0562c2d155d721a07f005fe5c11d4.bindPopup(popup_911396199f8a803e7de4af401d57da0a)
+        ;
+
+        
+    
+    
+            marker_62b0562c2d155d721a07f005fe5c11d4.bindTooltip(
+                `<div>
+                     Hoboken University Medical Center
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_62b0562c2d155d721a07f005fe5c11d4.setIcon(icon_45e7644762fd884c1897a5d64e44c8b2);
+            
+    
+            var marker_d498932fb784ad95f63c61e993f3f107 = L.marker(
+                [40.718289, -73.9582489],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_cdefb0fe6b205e4631c3f7b17b5fc872 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b004222507e6699e5bbf26410dd6cdbe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9275297b9d3d37ffd65887e953296ff = $(`<div id="html_d9275297b9d3d37ffd65887e953296ff" style="width: 100.0%; height: 100.0%;">             <b>Mount Sinai Doctors - Williamsburg</b><br>             Type: hospital<br>             Distance: 4.08 km<br>             Coordinates: 40.7183, -73.9582             </div>`)[0];
+                popup_b004222507e6699e5bbf26410dd6cdbe.setContent(html_d9275297b9d3d37ffd65887e953296ff);
+            
+        
+
+        marker_d498932fb784ad95f63c61e993f3f107.bindPopup(popup_b004222507e6699e5bbf26410dd6cdbe)
+        ;
+
+        
+    
+    
+            marker_d498932fb784ad95f63c61e993f3f107.bindTooltip(
+                `<div>
+                     Mount Sinai Doctors - Williamsburg
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d498932fb784ad95f63c61e993f3f107.setIcon(icon_cdefb0fe6b205e4631c3f7b17b5fc872);
+            
+    
+            var marker_6c73423325c2e381172b77547c027afd = L.marker(
+                [40.7420343, -73.9736761],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_1697e2f9d1ea1cfcbf5d07d5f0906abe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2ea4a02f46707328b7f9cb6839ae74b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d9f098975147543216088bcfa12bb70 = $(`<div id="html_1d9f098975147543216088bcfa12bb70" style="width: 100.0%; height: 100.0%;">             <b>NYU Langone Medical Center</b><br>             Type: hospital<br>             Distance: 4.25 km<br>             Coordinates: 40.7420, -73.9737             </div>`)[0];
+                popup_2ea4a02f46707328b7f9cb6839ae74b5.setContent(html_1d9f098975147543216088bcfa12bb70);
+            
+        
+
+        marker_6c73423325c2e381172b77547c027afd.bindPopup(popup_2ea4a02f46707328b7f9cb6839ae74b5)
+        ;
+
+        
+    
+    
+            marker_6c73423325c2e381172b77547c027afd.bindTooltip(
+                `<div>
+                     NYU Langone Medical Center
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6c73423325c2e381172b77547c027afd.setIcon(icon_1697e2f9d1ea1cfcbf5d07d5f0906abe);
+            
+    
+            var marker_82457e5823e854cf4c7d405772da6733 = L.marker(
+                [40.7340193, -74.0499478],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_dba46386d76b90ce614bd3a5e9a9bc6d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b65effad4c8e6fc25e0492c8bc6768db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f1c4476cfd19cff8df8f769649e898c7 = $(`<div id="html_f1c4476cfd19cff8df8f769649e898c7" style="width: 100.0%; height: 100.0%;">             <b>Christ Hospital</b><br>             Type: hospital<br>             Distance: 4.40 km<br>             Coordinates: 40.7340, -74.0499             </div>`)[0];
+                popup_b65effad4c8e6fc25e0492c8bc6768db.setContent(html_f1c4476cfd19cff8df8f769649e898c7);
+            
+        
+
+        marker_82457e5823e854cf4c7d405772da6733.bindPopup(popup_b65effad4c8e6fc25e0492c8bc6768db)
+        ;
+
+        
+    
+    
+            marker_82457e5823e854cf4c7d405772da6733.bindTooltip(
+                `<div>
+                     Christ Hospital
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_82457e5823e854cf4c7d405772da6733.setIcon(icon_dba46386d76b90ce614bd3a5e9a9bc6d);
+            
+    
+            var marker_adee48a87d5a186e2dd6f2bf8ea3450d = L.marker(
+                [40.7464784, -73.9717941],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_f6cfe8c8c6a09ec58c90ce7cac6eccc6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1cfc750f993df7911e6f43511c6ac0c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19a94315ac7a9fdad6c01571bbeda046 = $(`<div id="html_19a94315ac7a9fdad6c01571bbeda046" style="width: 100.0%; height: 100.0%;">             <b>NYU Langone Outpatient Surgery Center</b><br>             Type: hospital<br>             Distance: 4.73 km<br>             Coordinates: 40.7465, -73.9718             </div>`)[0];
+                popup_1cfc750f993df7911e6f43511c6ac0c6.setContent(html_19a94315ac7a9fdad6c01571bbeda046);
+            
+        
+
+        marker_adee48a87d5a186e2dd6f2bf8ea3450d.bindPopup(popup_1cfc750f993df7911e6f43511c6ac0c6)
+        ;
+
+        
+    
+    
+            marker_adee48a87d5a186e2dd6f2bf8ea3450d.bindTooltip(
+                `<div>
+                     NYU Langone Outpatient Surgery Center
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_adee48a87d5a186e2dd6f2bf8ea3450d.setIcon(icon_f6cfe8c8c6a09ec58c90ce7cac6eccc6);
+            
+    
+            var marker_fe60640062e13a87cb353afdfb12f57e = L.marker(
+                [40.7516073, -73.979708],
+                {
+}
+            ).addTo(map_3456fb673ebeca04e542c4d0330084b3);
+        
+    
+            var icon_64d86d49ab0300e8cad2dc4899b56678 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_127655a7c00d689619a21d27a727eefe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7494917f458bbf34dda86707f605c2a4 = $(`<div id="html_7494917f458bbf34dda86707f605c2a4" style="width: 100.0%; height: 100.0%;">             <b>Manhattan Restorative Health Sciences</b><br>             Type: hospital<br>             Distance: 4.86 km<br>             Coordinates: 40.7516, -73.9797             </div>`)[0];
+                popup_127655a7c00d689619a21d27a727eefe.setContent(html_7494917f458bbf34dda86707f605c2a4);
+            
+        
+
+        marker_fe60640062e13a87cb353afdfb12f57e.bindPopup(popup_127655a7c00d689619a21d27a727eefe)
+        ;
+
+        
+    
+    
+            marker_fe60640062e13a87cb353afdfb12f57e.bindTooltip(
+                `<div>
+                     Manhattan Restorative Health Sciences
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fe60640062e13a87cb353afdfb12f57e.setIcon(icon_64d86d49ab0300e8cad2dc4899b56678);
+            
+</script>
+</html>

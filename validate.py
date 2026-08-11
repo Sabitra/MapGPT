@@ -1,5 +1,5 @@
 from spatial_query_system import SpatialQuerySystem
-from tests.poi_matcher import FreePlacesClient, POIMatcher
+from poi_matcher import FreePlacesClient, POIMatcher
 
 def main():
     print("======================================================")

@@ -172,7 +172,8 @@ class SpatialQueryEngine:
 
     def __init__(self):
         self.geolocator = Nominatim(user_agent="spatial-query-system")
-        self.overpass_url = "https://overpass.private.coffee/api/interpreter"
+        # self.overpass_url = "https://overpass.private.coffee/api/interpreter"
+        self.overpass_url = "https://overpass-api.de/api/interpreter"
 
     def geocode_location(self, location_name: str) -> Optional[Tuple[float, float]]:
         """Geocode location name to coordinates"""
@@ -454,7 +455,7 @@ def main():
 
     # Example queries
     example_queries = [
-        "Find hospitals within 5km of New York",
+        "Find hospitals within 5km of Jodhpur",
         "Show restaurants near Bangalore",
         "List pharmacies within 2 miles of current location",
         "What banks are close to London?",
